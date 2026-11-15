@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embossed Circle Button Animation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header><h1>Embossed Circle Button Animation</h1></header>
+  <section class="demo-shell">
+    <div class="preview">
+      <p class="effect-name" id="effectName">Press Effect</p>
+      <button class="main-button press" id="mainButton" type="button" aria-label="Press effect button"><span id="buttonGlyph">✓</span></button>
+      <nav class="pager" aria-label="Choose button effect">
+        <button id="previous" type="button" aria-label="Previous effect">←</button>
+        <span id="counter">01 / 05</span>
+        <button id="next" type="button" aria-label="Next effect">→</button>
+      </nav>
+    </div>
+    <section class="code-panel">
+      <div class="code-header"><span>CSS SOURCE</span><button id="copyCss" type="button">Copy CSS</button></div>
+      <pre><code id="cssCode"></code></pre>
+    </section>
+  </section>
+  <p class="hint">Use the arrows to explore all five embossed button effects. Press the main button to interact.</p>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
